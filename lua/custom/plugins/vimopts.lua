@@ -23,4 +23,4 @@ vim.keymap.set({ 'n', 'i', 't' }, '<M-CR>', '<ESC><ESC>:ToggleTerm<CR>') -- Bott
 -- NOTE: Telescope ripgrep or grep with args
 vim.keymap.set('n', '<leader>sG', ":lua require('telescope').extensions.live_grep_args.live_grep_args()<CR>", { desc = '[S]earch Live [G]rep Args' })
 
-vim.keymap.set('n', '<M-C-f>', ':Neotree toggle reveal')
+vim.keymap.set('n', '<M-C-f>', ':Neotree toggle reveal right<CR>')

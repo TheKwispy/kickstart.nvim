@@ -327,7 +327,13 @@ require('lazy').setup({
       picker = {
         sources = {
           files = {},
-          explorer = {},
+          explorer = {
+            layout = {
+              layout = {
+                position = 'right',
+              },
+            },
+          },
           gh_issue = {},
           gh_pr = {},
         },
